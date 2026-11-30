@@ -9,7 +9,7 @@ publication_type: conference
 display_order: 10
 topics:
   - _research_topics/new-mimo.md
-doi: 10.1109/IWCMC65282.2025.11059433
+doi: https://ieeexplore.ieee.org/document/11059433
 bibtex: >
   @InProceedings{chen-IWCMC25,
     author    = {Chen, Yuanbin and He, Dongxuan and Li, Shunyu and Mao, Tianqi},
