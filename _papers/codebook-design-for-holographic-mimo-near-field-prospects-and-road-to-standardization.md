@@ -6,6 +6,7 @@ conference: Proc. of IEEE IWCMC
 year: 2025
 author_role: first
 publication_type: conference
+display_order: 10
 topics:
   - _research_topics/new-mimo.md
 doi: 10.1109/IWCMC65282.2025.11059433
