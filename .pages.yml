@@ -245,7 +245,7 @@ content:
     type: group
     items:
     - name: papers
-      label: All Papers (33)
+      label: All Papers (34)
       type: collection
       path: _papers
       filename: &papers_filename
@@ -402,6 +402,7 @@ content:
       fields: *papers_fields
       exclude:
       - attention-enhanced-channel-estimation-for-6g-mimo-in-unifying-far-field-and-near-field.md
+      - chen_GCw24.md
       - codebook-design-for-holographic-mimo-near-field-prospects-and-road-to-standardization.md
       - exploiting-structured-sparsity-in-near-field-from-the-perspective-of-decomposition.md
       - fast-and-robust-channel-estimation-for-hmimo-a-graph-based-wavenumber-domain-approach.md
@@ -420,7 +421,7 @@ content:
       - wavenumber-domain-near-field-channel-estimation-beyond-the-fresnel-bound.md
       - wavenumber-domain-sparse-channel-estimation-in-holographic-mimo.md
     - name: first_author_conferences
-      label: First-Author Conferences (4)
+      label: First-Author Conferences (5)
       type: collection
       path: _papers
       filename: *papers_filename
@@ -472,6 +473,7 @@ content:
       exclude:
       - active-ris-robust-beamforming.md
       - angular-distance-estimation.md
+      - chen_GCw24.md
       - codebook-design-for-holographic-mimo-near-field-prospects-and-road-to-standardization.md
       - harnessing-rydberg-receivers.md
       - high-mobility-millimeter-wave.md
