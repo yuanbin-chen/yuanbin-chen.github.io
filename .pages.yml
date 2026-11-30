@@ -245,7 +245,7 @@ content:
     type: group
     items:
     - name: papers
-      label: All Papers (34)
+      label: All Papers (35)
       type: collection
       path: _papers
       filename: &papers_filename
@@ -415,6 +415,7 @@ content:
       - ris-electromagnetic-joint-model.md
       - ris-uav-secure-transmission.md
       - ris-wireless-beacon-estimation.md
+      - tang_wcnc_2022.md
       - two-timescale-beamforming-optimization-for-downlink-multi-user-holographic-mimo-surfaces.md
       - uav-trajectory-resource-allocation.md
       - unified-near-far-paradigm.md
@@ -454,6 +455,7 @@ content:
       - ris-vehicular-networks.md
       - ris-wireless-beacon-estimation.md
       - robust-transmission-statistical-csi.md
+      - tang_wcnc_2022.md
       - two-timescale-beamforming-optimization-for-downlink-multi-user-holographic-mimo-surfaces.md
       - uav-trajectory-resource-allocation.md
       - unified-holographic-mimo.md
@@ -461,7 +463,7 @@ content:
       - unifying-far-near-field.md
       - wideband-quantum-transduction.md
     - name: coauthor_papers
-      label: Co-Author Papers (14)
+      label: Co-Author Papers (15)
       type: collection
       path: _papers
       filename: *papers_filename
