@@ -49,4 +49,4 @@ items:
     deadline: 31 December 2027
     url: https://spj.science.org/page/space/si/atomic-to-space
     link_label: URL
-    pinned: false
+    pinned: true
