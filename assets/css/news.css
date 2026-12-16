@@ -46,8 +46,12 @@
   text-underline-offset: 0.15em;
 }
 
-.news-images,
-.news-attachments {
+.news-entry-detail a[download] {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.news-images {
   display: flex;
   flex-wrap: wrap;
   gap: 0.4em 0.8em;
@@ -65,17 +69,6 @@
   object-fit: contain;
   background: var(--site-surface);
   border-radius: 4px;
-}
-
-.news-attachments {
-  padding: 0;
-  list-style: none;
-}
-
-.news-attachments a {
-  overflow-wrap: anywhere;
-  text-decoration: underline;
-  text-underline-offset: 0.15em;
 }
 
 @media (max-width: 560px) {

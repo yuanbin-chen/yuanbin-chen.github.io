@@ -10,15 +10,21 @@
 {% assign news_has_images = false %}
 <ul class="news-updates">
   {% for item in ordered_news limit: news_limit %}
+    {% assign news_url = item.url | strip %}
+    {% assign news_attachments = item.attachments | where_exp: 'attachment', 'attachment.file' | where_exp: 'attachment', 'attachment.file != ""' %}
     <li class="news-entry">
       <time datetime="{{ item.month | escape }}">{{ item.month | append: '-01' | date: "%b %Y" }}</time>
       <div class="news-entry-content">
         <p class="news-entry-title">{% if item.pinned == true %}<span class="news-pin">Pinned</span>{% endif %}{{ item.title | escape }}</p>
-        {% if item.description or item.deadline or item.url %}
+        {% if item.description or item.deadline or news_url != '' or news_attachments.size > 0 %}
           <p class="news-entry-detail">
             {{ item.description | escape }}
             {% if item.deadline %}<span class="news-deadline">Submission deadline {{ item.deadline | escape }}.</span>{% endif %}
-            {% if item.url %}<a href="{{ item.url | relative_url | escape }}">{{ item.link_label | default: 'Details' | escape }}</a>{% endif %}
+            {% if news_url != '' %}<a href="{{ news_url | relative_url | escape }}">{{ item.link_label | default: 'Details' | escape }}</a>{% endif %}
+            {% for attachment in news_attachments %}
+              {% assign attachment_filename = attachment.file | split: '/' | last %}
+              <a href="{{ attachment.file | relative_url | escape }}" download>{{ attachment.label | default: attachment_filename | escape }}</a>
+            {% endfor %}
           </p>
         {% endif %}
         {% assign news_images = item.images | where_exp: 'photo', 'photo.image' | where_exp: 'photo', 'photo.image != ""' %}
@@ -33,15 +39,6 @@
               </a>
             {% endfor %}
           </div>
-        {% endif %}
-        {% assign news_attachments = item.attachments | where_exp: 'attachment', 'attachment.file' | where_exp: 'attachment', 'attachment.file != ""' %}
-        {% if news_attachments.size > 0 %}
-          <ul class="news-attachments" aria-label="Attachments">
-            {% for attachment in news_attachments %}
-              {% assign attachment_filename = attachment.file | split: '/' | last %}
-              <li><a href="{{ attachment.file | relative_url | escape }}" download>{{ attachment.label | default: attachment_filename | escape }}</a></li>
-            {% endfor %}
-          </ul>
         {% endif %}
       </div>
     </li>
