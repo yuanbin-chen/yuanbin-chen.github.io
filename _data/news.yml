@@ -8,11 +8,14 @@ items:
       for Future Communication and Sensing" with Prof. Chau Yuen, Dr. Tierui
       Gong, Dr. Qihao Peng, and our team. 
     pinned: false
+    images:
+      - image: /assets/img/1797144411877.jpg
+        alt: 2026 IEEE GC Tutorial - Quantum Sensing
     attachments:
       - file: /assets/news-files/Slides_SWM_2026GC_TUT.pdf
         label: Slides
   - title: Paper Submitted
-    month: 2027-10
+    month: 2026-10
     description: >-
       Our latest research paper titled "Rydberg Atomic Quantum Receivers for
       OFDM Systems: An Atomic-Comb Design" has been submitted to IEEE Journal
@@ -20,7 +23,7 @@ items:
     link_label: arXiv preprint
     pinned: false
   - title: IEEE Communications Magazine · Call for Papers
-    month: 2027-10
+    month: 2026-10
     description: >-
       Lead Guest Editor for Special Issue “The Upper Mid-Band (FR3) for 6G:
       Technologies, Systems, and Deployment.”
@@ -29,7 +32,7 @@ items:
     link_label: URL
     pinned: true
   - title: IEEE Wireless Communications · Call for Papers
-    month: 2027-09
+    month: 2026-09
     description: >-
       Lead Guest Editor for Special Issue “Atomic-to-Network: Quantum Radio
       Front-Ends for 6G Wireless Communications and Sensing.”
