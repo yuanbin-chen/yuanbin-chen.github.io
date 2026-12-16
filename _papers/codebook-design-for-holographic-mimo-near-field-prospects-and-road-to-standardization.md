@@ -20,7 +20,9 @@ bibtex: >
     doi       = {10.1109/IWCMC65282.2025.11059433},
     keywords  = {Training;Roads;Millimeter wave technology;3GPP;Proposals;Artificial intelligence;Standards;Antennas;Signal resolution;Mobile computing;Holographic MIMO;6G;near-field communications;codebook design;standardization},
   }
-notes: Best Paper Award
+badges:
+- text: Best Paper Award
+  color: Gold
 selected: false
 order: 120
 ---

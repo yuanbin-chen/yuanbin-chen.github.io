@@ -12,6 +12,11 @@ media:
   output: /cv
   extensions:
   - pdf
+- name: news_files
+  label: News attachments
+  input: assets/news-files
+  output: /assets/news-files
+  extensions: [pdf, ppt, pptx, doc, docx, xls, xlsx, csv, txt, zip]
 content:
 - name: profile
   label: Profile and contact
@@ -357,6 +362,25 @@ content:
         label: BibTeX citation
         type: text
         description: Paste the BibTeX entry to enable copying and downloading it.
+      - name: badges
+        label: Publication badges
+        type: object
+        description: Add any label and choose its color. You can add multiple badges.
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.text}'
+        fields:
+        - name: text
+          label: Badge text
+          type: string
+          required: true
+        - name: color
+          label: Badge color
+          type: select
+          default: Blue
+          options:
+            values: [Blue, Red, Gold, Green, Purple]
       - name: notes
         label: Publication note
         type: string
@@ -678,6 +702,41 @@ content:
     - name: link_label
       label: Link text
       type: string
+    - name: pinned
+      label: Pin to top
+      description: Show this item above unpinned news on the homepage and News page.
+      type: boolean
+      default: false
+    - name: images
+      label: News images
+      type: object
+      list: true
+      fields:
+      - name: image
+        label: Image
+        type: image
+        required: true
+        options:
+          media: images
+      - name: alt
+        label: Image description
+        type: string
+        description: Briefly describe what the image shows.
+    - name: attachments
+      label: News attachments
+      type: object
+      list: true
+      fields:
+      - name: file
+        label: File
+        type: file
+        required: true
+        options:
+          media: news_files
+      - name: label
+        label: Download link text
+        type: string
+        description: Leave blank to show the filename.
 - name: navigation
   label: Navigation
   type: file

@@ -23,6 +23,17 @@
   color: var(--site-card-text);
 }
 
+.news-pin {
+  display: inline-block;
+  margin-inline-end: 0.5em;
+  padding: 0 0.4em;
+  border: 1px solid var(--site-border);
+  border-radius: 4px;
+  color: var(--global-theme-color);
+  font-size: 0.8em;
+  vertical-align: 0.08em;
+}
+
 .news-entry-detail {
   max-width: 87ch;
   margin: 2px 0 0;
@@ -31,6 +42,38 @@
 
 .news-entry-detail a {
   white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.news-images,
+.news-attachments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 0.8em;
+  margin: 0.55em 0 0;
+}
+
+.news-images a {
+  width: min(180px, 100%);
+}
+
+.news-images img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: var(--site-surface);
+  border-radius: 4px;
+}
+
+.news-attachments {
+  padding: 0;
+  list-style: none;
+}
+
+.news-attachments a {
+  overflow-wrap: anywhere;
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }

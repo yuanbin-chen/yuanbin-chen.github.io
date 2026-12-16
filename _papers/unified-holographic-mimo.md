@@ -25,7 +25,9 @@ bibtex: >-
     doi = {10.1109/MCOM.001.2300845},
     url = {https://doi.org/10.1109/MCOM.001.2300845}
   }
-notes: ESI Highly Cited Paper
+badges:
+- text: ESI Highly Cited Paper
+  color: Red
 selected: true
 image: /assets/img/CM2025.jpg
 image_alt: Electromagnetic fields with different wavenumbers

@@ -13,6 +13,7 @@
 {% else %}
 <ul class="bibliography" role="list">
 {% endif %}
+{% assign badge_colors = 'blue,red,gold,green,purple' | split: ',' %}
 {% for paper in displayed_papers %}
   {% assign paper_link = paper.doi | default: paper.page %}
   {% assign paper_id = paper.relative_path | split: '/' | last | remove: '.md' %}
@@ -55,8 +56,16 @@
         {% endif %}
         {% if paper.notes and paper.notes != '' %}
           {% assign note_text = paper.notes | downcase %}
-          <strong class="publication-note{% if note_text contains 'esi highly cited' %} publication-note-highly-cited{% endif %}">{{ paper.notes | escape }}</strong>
+          <strong class="publication-note{% if note_text contains 'esi highly cited' %} publication-badge publication-badge--red{% elsif note_text contains 'best paper award' or note_text contains 'best workshop paper award' %} publication-badge publication-badge--gold{% endif %}">{{ paper.notes | escape }}</strong>
         {% endif %}
+        {% for badge in paper.badges %}
+          {% assign badge_text = badge.text | strip %}
+          {% if badge_text != '' %}
+            {% assign badge_color = badge.color | downcase %}
+            {% unless badge_colors contains badge_color %}{% assign badge_color = 'blue' %}{% endunless %}
+            <strong class="publication-badge publication-badge--{{ badge_color }}">{{ badge_text | escape }}</strong>
+          {% endif %}
+        {% endfor %}
         {% if paper.others and paper.others != '' %}{{ paper.others | escape }}{% endif %}
       </div>
       {% if include.featured and paper.summary and paper.summary != '' %}

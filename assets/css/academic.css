@@ -329,16 +329,62 @@ html:not([data-theme="dark"]) .wrapper a:hover {
   color: var(--global-theme-color);
 }
 
-.publications .publication-note-highly-cited {
+.publications .publication-badge {
   padding: 0 4px;
   border-radius: 3px;
-  background: #fff0ee;
-  color: #a72219;
+  font-size: 0.875rem;
+  background: var(--badge-background);
+  color: var(--badge-text);
 }
 
-html[data-theme="dark"] .publications .publication-note-highly-cited {
-  background: #392124;
-  color: #ffaaa0;
+.publication-badge--blue {
+  --badge-background: #e8f1fb;
+  --badge-text: #1c4c82;
+}
+
+.publication-badge--red {
+  --badge-background: #fff0ee;
+  --badge-text: #a72219;
+}
+
+.publication-badge--gold {
+  --badge-background: #fff0c7;
+  --badge-text: #744600;
+}
+
+.publication-badge--green {
+  --badge-background: #e5f4e9;
+  --badge-text: #235936;
+}
+
+.publication-badge--purple {
+  --badge-background: #f2eafd;
+  --badge-text: #5d358a;
+}
+
+html[data-theme="dark"] .publication-badge--blue {
+  --badge-background: #20344e;
+  --badge-text: #b9d8ff;
+}
+
+html[data-theme="dark"] .publication-badge--red {
+  --badge-background: #392124;
+  --badge-text: #ffaaa0;
+}
+
+html[data-theme="dark"] .publication-badge--gold {
+  --badge-background: #493818;
+  --badge-text: #ffda8a;
+}
+
+html[data-theme="dark"] .publication-badge--green {
+  --badge-background: #1d3c2b;
+  --badge-text: #b4eac4;
+}
+
+html[data-theme="dark"] .publication-badge--purple {
+  --badge-background: #392a4d;
+  --badge-text: #dec3ff;
 }
 
 .publications li[id]:target .publication-title {

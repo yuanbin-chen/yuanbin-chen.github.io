@@ -22,7 +22,9 @@ bibtex: |
     pages     = {1373-1379},
     doi       = {10.1109/GCWkshps58843.2023.10464973},
   }
-notes: Best Workshop Paper Award
+badges:
+- text: Best Workshop Paper Award
+  color: Gold
 selected: false
 order: 260
 topics: []
