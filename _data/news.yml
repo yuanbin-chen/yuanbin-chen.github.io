@@ -25,7 +25,7 @@ items:
     deadline: 15 March 2027
     url: https://www.comsoc.org/publications/magazines/ieee-communications-magazine/cfp/upper-mid-band-fr3-6g-technologies-systems-and-deployment
     link_label: URL
-    pinned: false
+    pinned: true
   - title: IEEE Wireless Communications · Call for Papers
     month: 2027-09
     description: >-
@@ -34,7 +34,7 @@ items:
     deadline: 1 March 2027
     url: https://www.comsoc.org/publications/magazines/ieee-wireless-communications/cfp/atomic-network-quantum-radio-front-ends-6g-wireless-communications-and-sensing
     link_label: URL
-    pinned: false
+    pinned: true
   - title: "Space: Science & Technology · Call for Papers"
     month: 2026-08
     description: >-
