@@ -1,6 +1,14 @@
 heading: News
 description: Research updates and calls for papers from Yuanbin Chen.
 items:
+  - title: 2026 IEEE GLOBECOM Tutorial
+    month: 2026-12
+    description: >
+      I am happy to co-presented a tutorial on "Rydberg Atomic Quantum Receivers
+      for Future Communication and Sensing" with Prof. Chau Yuen, Dr. Tierui
+      Gong, Dr. Qihao Peng, and our team. 
+    link_label: Slides
+    pinned: false
   - title: Paper Submitted
     month: 2027-10
     description: >-
@@ -8,6 +16,7 @@ items:
       OFDM Systems: An Atomic-Comb Design" has been submitted to IEEE Journal
     url: https://arxiv.org/abs/2610.15306
     link_label: arXiv preprint
+    pinned: false
   - title: IEEE Communications Magazine · Call for Papers
     month: 2027-10
     description: >-
@@ -16,6 +25,7 @@ items:
     deadline: 15 March 2027
     url: https://www.comsoc.org/publications/magazines/ieee-communications-magazine/cfp/upper-mid-band-fr3-6g-technologies-systems-and-deployment
     link_label: URL
+    pinned: false
   - title: IEEE Wireless Communications · Call for Papers
     month: 2027-09
     description: >-
@@ -24,6 +34,7 @@ items:
     deadline: 1 March 2027
     url: https://www.comsoc.org/publications/magazines/ieee-wireless-communications/cfp/atomic-network-quantum-radio-front-ends-6g-wireless-communications-and-sensing
     link_label: URL
+    pinned: false
   - title: "Space: Science & Technology · Call for Papers"
     month: 2026-08
     description: >-
@@ -33,10 +44,4 @@ items:
     deadline: 31 December 2027
     url: https://spj.science.org/page/space/si/atomic-to-space
     link_label: URL
-  - title: 2026 IEEE GLOBECOM Tutorial
-    month: 2026-12
-    description: >
-      I am happy to co-presented a tutorial on "Rydberg Atomic Quantum Receivers
-      for Future Communication and Sensing" with Prof. Chau Yuen, Dr. Tierui
-      Gong, Dr. Qihao Peng, and our team. 
-    link_label: Slides
+    pinned: false
