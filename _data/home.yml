@@ -1,7 +1,7 @@
-introduction: I am a Postdoctoral Research Fellow at School of Electrical and
-  Electronic Engineering (EEE), Nanyang Technological University (NTU),
-  Singapore, working with [Prof. Chau
-  Yuen](https://blogs.ntu.edu.sg/chau-yuen/).
+introduction: >-
+  I am a Postdoctoral Research Fellow at School of Electrical and Electronic
+  Engineering (EEE), Nanyang Technological University (NTU), Singapore, working
+  with [Prof. Chau Yuen](https://blogs.ntu.edu.sg/chau-yuen/).
 distinction: Stanford/Elsevier World's Top 2% Scientists (2024 - current)
 interests_intro: "My research interests include:"
 research_interests:
@@ -17,7 +17,7 @@ research_interests:
   - title: UAV / V2X Networks
     url: /research/#v2x-uav-networks
 news_heading: News
-news_count: 4
+news_count: 5
 news_link_label: All news
 featured_heading: Selected Publications
 featured_link_label: View all publications
